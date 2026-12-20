@@ -1,6 +1,6 @@
 import streamlit as st
 
-st.title("Welcome to Oscar's Website!")
+st.title("Welcome to Toogic's Website!")
 
 st.subheader("ToogOS & Adminspace")
 st.write("ToogOS Status: In Beta and not released(yet)")
